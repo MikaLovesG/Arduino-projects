@@ -41,6 +41,6 @@ Although industrial lighting systems provide useful examples, their configuratio
 
 The solution was to simplify the concept and focus on the essential mechanism: detecting ambient light and switching an LED according to a predefined threshold.
 
-##Simulation 
+## Simulation 
 
 https://wokwi.com/projects/484571079644731393
