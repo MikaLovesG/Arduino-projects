@@ -1,4 +1,4 @@
-Automatic Light Control
+## Automatic Light Control
 
 Status: Tested in the Wokwi simulator.
 
