@@ -1,20 +1,5 @@
-Status: Tested in the Wokwi simulator.
+Code (sketch.ino) 
 
-Objective
-Control three LEDs in a repeating traffic light sequence.
-
-Components
-Arduino Uno
-Red, yellow and green LEDs
-3 × 220 Ω resistors
-Wiring
-Pin 10 → resistor → red LED → GND
-Pin 9 → resistor → yellow LED → GND
-Pin 8 → resistor → green LED → GND
-How it works
-The program switches one LED on at a time: red for 4 s, yellow for 1 s, green for 4 s, yellow for 1 s.
-
-Code
 const int RED = 10, YELLOW = 9, GREEN = 8;
 
 void setup() {
@@ -48,9 +33,3 @@ light(GREEN, 4000);
 light(YELLOW, 1000);
 
 }
-
-Challenge
-Dragging wires on a tablet was rather difficult, so the circuit was defined in diagram.json and run on a phone. Looking at the current situation, perhaps coding details  presented comparable difficulties in setup. The upside is that anyone can get the model up and running relatively quickly. 
-
-Results
-
