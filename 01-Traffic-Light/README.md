@@ -1,4 +1,5 @@
 # Traffic Light
+Status: Tested in the Wokwi simulator.
 
 ## Project Overview
 
