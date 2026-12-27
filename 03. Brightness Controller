@@ -1,0 +1,31 @@
+Status: Tested in the Wokwi simulator.
+
+Objective
+Adjust the brightness of an LED with a potentiometer.
+
+Components
+Arduino Uno
+Potentiometer
+LED
+220 Ω resistor
+Wiring
+Potentiometer VCC → 5V, GND → GND, SIG → A0
+Pin 9 → resistor → LED → GND
+How it works
+The Arduino reads the potentiometer (0–1023), divides the value by 4 (0–255) and sends it to pin 9 as a PWM signal.
+
+Code
+void setup() {
+
+pinMode(9, OUTPUT);
+
+}
+
+void loop() {
+
+analogWrite(9, analogRead(A0) / 4);
+
+}
+
+Results
+[Screenshot of the circuit and simulation]
