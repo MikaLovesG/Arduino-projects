@@ -1,9 +1,9 @@
 # Traffic Light
 Status: Tested in the Wokwi simulator.
 
-## Project Overview
+## Objective 
 
-This project simulates a basic traffic
+To simulate a basic traffic
 light system using Arduino.
 
 ## Components
