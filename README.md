@@ -27,7 +27,6 @@ Most projects in this collection use "sketch.ino" and "diagram.json". Project 04
 
 Tips for Beginners
 
-- Choose your tools carefully. Select software and hardware that suit your available devices, resources, and experience.
 - Check the basics first. If your code does not run, inspect brackets, semicolons, pin assignments, and file placement. I stuggled a lot with this. 
 - Ask questions. Do not hesitate to approach teachers, classmates, or friends with STEM experience. Learning becomes easier when you exchange ideas.
 - Experiment gradually. Change one parameter at a time so that you can identify what caused an unexpected result.
