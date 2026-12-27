@@ -4,7 +4,7 @@ Hello, this collection contains 4 projects that I think are interesting and begi
 
 | Project | Simulation |
 
-| [01 Traffic Light] | [Wokwi] (https://wokwi.com/projects/484482313828970497) |
+| [01 Traffic Light] | [Wokwi](https://wokwi.com/projects/484482313828970497) |
 
 | [02 Automatic Light Control] | [Wokwi](https://wokwi.com/projects/484571079644731393) |
 
