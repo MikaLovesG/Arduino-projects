@@ -1,4 +1,4 @@
-##LED Matrix Running Text
+## LED Matrix Running Text
 
 Status: Tested in the Wokwi simulator.
 
