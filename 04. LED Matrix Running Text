@@ -1,19 +1,5 @@
-Status: Tested in the Wokwi simulator.
+Code (sketch.ino) 
 
-Objective
-Scroll a name across an LED matrix.
-
-Components
-Arduino Uno
-4 chained 8×8 MAX7219 LED matrix modules
-Libraries: MD_Parola, MD_MAX72XX
-Wiring
-VCC → 5V, GND → GND
-DIN → pin 11, CS → pin 10, CLK → pin 13
-How it works
-The MD_Parola library animates the text from right to left and restarts it after each pass.
-
-Code
 #include <MD_Parola.h>
 
 #include <MD_MAX72xx.h>
@@ -36,7 +22,5 @@ if (display.displayAnimate()) display.displayReset();
 
 }
 
-Challenge
-The first build failed because code had been placed in libraries.txt. It was a mistake. Moving it to sketch.ino and listing only library names fixed it.
+Code (diagram.json) 
 
-Results
