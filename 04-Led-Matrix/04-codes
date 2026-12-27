@@ -23,3 +23,8 @@ if (display.displayAnimate()) display.displayReset();
 }
 
 Code (diagram.json) 
+
+Libraries. txt
+
+MD_Parola
+MD_MAX72XX
